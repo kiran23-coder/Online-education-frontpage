@@ -1,0 +1,7 @@
+{
+    "livePreview.hostIP": "192.168.65.67",
+    "livePreview.httpHeaders": {
+        
+        "Accept-Ranges": "bytes"
+    }
+}
